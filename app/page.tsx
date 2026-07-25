@@ -260,7 +260,7 @@ function PosterCard({ item, onSelect }: { item: CatalogItem; onSelect: (item: Ca
 function PreviewModal({ item, onClose }: { item: CatalogItem; onClose: () => void }) {
   const handleWhatsAppOrder = () => {
     const message = encodeURIComponent(`Mujhe "${item.title}" jaisa creative design/video order karna hai. Meri shop ke liye details share karta/karti hoon.`);
-    window.open(`https://wa.me/?text=${message}`, '_blank');
+     window.open(`https://wa.me/918007862072?text=${message}`, '_blank');
   };
 
   return (
@@ -414,8 +414,8 @@ export default function Page() {
   const posterItems = filteredItems.filter((item) => item.type === 'poster');
 
   const handleWhatsAppOrder = () => {
-    const message = encodeURIComponent('Mujhe custom video order karna hai ₹300 mein. Meri shop ke liye bhi aisi video chahiye!');
-    window.open(`https://wa.me/?text=${message}`, '_blank');
+    const message = encodeURIComponent('Mujhe custom video order karna hai. Meri shop ke liye bhi aisi video chahiye!');
+    window.open(`https://wa.me/918007862072?text=${message}`, '_blank');
   };
 
   return (
